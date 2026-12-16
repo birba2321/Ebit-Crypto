@@ -3,7 +3,7 @@
 // Non distribuire su una rete reale con fondi veri. Vedi README.md in questa cartella.
 pragma solidity ^0.8.0;
 
-contract EbitStaking {
+contract StakingEsempio {
     mapping(address => uint256) public balances;
     mapping(address => uint256) public stakingStart;
     uint256 public rewardRate = 5; // 5% annuale

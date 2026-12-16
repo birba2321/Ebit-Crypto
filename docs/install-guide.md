@@ -1,6 +1,6 @@
-# Guida di installazione del prototipo Ebit
+# Guida di installazione del prototipo PrimaDiMinare
 
-Questa guida riguarda il **simulatore desktop per valutare i rischi del mining** presente nella repository. Non esiste un'app Ebit pubblicata su App Store o Google Play, né un APK ufficiale da installare.
+Questa guida riguarda il **simulatore desktop per valutare i rischi del mining** presente nella repository. Non esiste un'app PrimaDiMinare pubblicata su App Store o Google Play, né un APK ufficiale da installare.
 
 ## Requisiti
 
@@ -22,7 +22,7 @@ Le dipendenze dell'interfaccia non sono ancora raccolte in un file di requisiti 
 Dalla cartella principale della repository:
 
 ```bash
-python wallet-app/ebit_app_advanced.py
+python app/prima_di_minare.py
 ```
 
 Se il comando `python` non è disponibile, prova con `python3`.
@@ -43,7 +43,7 @@ I risultati si aggiornano mentre scrivi e includono costo elettrico, ricompense 
 ## Avvio da riga di comando
 
 ```bash
-python wallet-app/risk_calculator.py \
+python app/risk_calculator.py \
   --hardware-cost 3000 \
   --power-watts 3000 \
   --electricity-price 0.30 \

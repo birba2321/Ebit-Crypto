@@ -4,7 +4,7 @@ import unittest
 from pathlib import Path
 
 MODULE_PATH = (
-    Path(__file__).resolve().parents[1] / "wallet-app" / "risk_calculator.py"
+    Path(__file__).resolve().parents[1] / "app" / "risk_calculator.py"
 )
 SPEC = importlib.util.spec_from_file_location("risk_calculator", MODULE_PATH)
 risk_calculator = importlib.util.module_from_spec(SPEC)
