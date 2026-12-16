@@ -22,3 +22,8 @@ Nel prototipo Ebit, “minare” significa chiedere al programma di creare un nu
 ## Perché simularlo
 
 La simulazione permette di osservare in sicurezza concetti di base — blocchi, hash, ricompense e crescita del saldo — prima di affrontare problemi molto più complessi come identità, sicurezza, consenso distribuito e prevenzione degli abusi.
+
+
+## Dalla simulazione alla valutazione dei rischi
+
+Vedere le ricompense crescere non basta per decidere se minare conviene. Prima di comprare hardware o sottoscrivere un contratto, usa la [guida alla valutazione dei rischi](risk-guide.md) e il calcolatore in `wallet-app/risk_calculator.py` per confrontare ricompense, elettricità, hardware e scenari sfavorevoli.

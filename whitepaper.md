@@ -13,6 +13,7 @@ Questa resta la visione di partenza, ma non va confusa con ciò che il codice fa
 
 La repository contiene:
 
+- un calcolatore educativo che confronta ricompense, elettricità, hardware, commissioni, fermi e scenari sfavorevoli;
 - un prototipo desktop in Python/Kivy che crea una catena di blocchi in memoria;
 - una ricompensa simulata di 0,01 Ebit per blocco;
 - una dashboard con saldo, storico dei blocchi e grafico;
@@ -40,17 +41,17 @@ Di conseguenza, **gli Ebit mostrati dal simulatore non hanno valore economico** 
 
 Una moneta con valore richiederebbe molto più di un'interfaccia e di due contratti di esempio: sicurezza crittografica, audit indipendenti, manutenzione continua, una comunità di utenti, liquidità, assistenza e conformità alle regole applicabili alle criptoattività. Inoltre, ricompense ottenibili da telefono sarebbero un bersaglio immediato per bot ed emulatori.
 
-Per questo il progetto viene ricondotto al suo ambito più onesto e sostenibile: **imparare, sperimentare e mostrare un prototipo**.
+Per questo il progetto viene ricondotto al suo ambito più onesto e sostenibile: **aiutare chi valuta il mining a riconoscere costi, rischi e promesse irrealistiche prima di spendere soldi**.
 
 ## 5. Direzione possibile
 
 Se il prototipo verrà ripreso, i passi sensati sono, in ordine:
 
-1. installazione riproducibile e documentazione verificata;
-2. separazione tra logica della blockchain e interfaccia grafica;
-3. test automatici per blocchi, saldi e ricompense simulate;
-4. persistenza locale trasparente;
-5. eventuale versione a punti o su testnet, solo dopo aver verificato un interesse reale e senza fondi veri.
+1. integrare costi e scenari di stress nell'interfaccia, accanto alle ricompense simulate;
+2. aggiungere esempi guidati e una checklist anti-truffa per principianti;
+3. installazione riproducibile e documentazione verificata;
+4. separazione tra logica della blockchain e interfaccia grafica, con test automatici;
+5. persistenza locale trasparente delle simulazioni, senza dati finanziari reali.
 
 Non sono previste date di lancio, quotazioni o rendimenti.
 
