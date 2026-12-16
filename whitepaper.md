@@ -1,136 +1,61 @@
-# Ebit – Criptovaluta Democratica, Leggera e Sostenibile
+# Ebit — concept e stato del prototipo
 
-**Autore**: Team Ebit  
-**Data**: Ottobre 2025
+**Stato:** prototipo educativo  
+**Ultimo aggiornamento:** dicembre 2026
 
----
+## 1. Idea originale
 
-## 1. Introduzione
+Ebit nasceva dall'idea di rendere il mining di una moneta digitale più accessibile, anche da dispositivi mobili, con un consumo energetico contenuto. L'algoritmo immaginato era chiamato **Proof of Efficiency (PoE)**: piccoli compiti distribuiti, ricompense proporzionali a partecipazione e affidabilità, e un'attenzione particolare all'impatto ambientale.
 
-Nel contesto attuale delle criptovalute, la complessità tecnica e il consumo energetico elevato rappresentano barriere significative per l’adozione su larga scala. Ebit nasce con l’obiettivo di democratizzare il mining, rendendolo accessibile anche da dispositivi mobili, con un impatto energetico minimo e guadagni costanti nel tempo.
+Questa resta la visione di partenza, ma non va confusa con ciò che il codice fa oggi.
 
----
+## 2. Che cosa esiste oggi
 
-## 2. Visione
+La repository contiene:
 
-Ebit è una criptovaluta progettata per essere:
-- Semplice da minare
-- Leggera e sostenibile
-- Equa e anti-speculativa
+- un prototipo desktop in Python/Kivy che crea una catena di blocchi in memoria;
+- una ricompensa simulata di 0,01 Ebit per blocco;
+- una dashboard con saldo, storico dei blocchi e grafico;
+- due smart contract Solidity di studio per staking e governance semplificata;
+- guide introduttive al prototipo.
 
----
+Il prototipo è utile per osservare concetti come blocco precedente, hash, saldo e ricompensa, senza usare denaro vero.
 
-## 3. Architettura Tecnica
+## 3. Che cosa non esiste ancora
 
-### 3.1 Algoritmo di Consenso: Proof of Efficiency (PoE)
+Non sono implementati:
 
-- Micro-task distribuiti
-- Premi proporzionali alla durata e affidabilità del nodo
-- Ottimizzato per CPU mobili e ARM
+- una rete di nodi che raggiungono un consenso;
+- l'algoritmo Proof of Efficiency;
+- wallet reali con chiavi pubbliche/private e firme;
+- transazioni tra utenti;
+- salvataggio permanente della catena;
+- difese contro bot, emulatori e identità multiple;
+- un token distribuito, una testnet o una mainnet;
+- app Android o iOS.
 
-### 3.2 Blockchain Leggera
+Di conseguenza, **gli Ebit mostrati dal simulatore non hanno valore economico** e non rappresentano una promessa di guadagno futuro.
 
-- Tempo di blocco: 15 secondi
-- Dimensione massima blocco: 250 KB
-- Compressione dati: LZ4
+## 4. Perché non lanciarla come moneta reale
 
-### 3.3 Wallet Mobile
+Una moneta con valore richiederebbe molto più di un'interfaccia e di due contratti di esempio: sicurezza crittografica, audit indipendenti, manutenzione continua, una comunità di utenti, liquidità, assistenza e conformità alle regole applicabili alle criptoattività. Inoltre, ricompense ottenibili da telefono sarebbero un bersaglio immediato per bot ed emulatori.
 
-- App Android/iOS con mining integrato
-- Modalità “Eco”
-- Sincronizzazione automatica
+Per questo il progetto viene ricondotto al suo ambito più onesto e sostenibile: **imparare, sperimentare e mostrare un prototipo**.
 
----
+## 5. Direzione possibile
 
-## 4. Mining da Smartphone
+Se il prototipo verrà ripreso, i passi sensati sono, in ordine:
 
-### Requisiti Minimi
+1. installazione riproducibile e documentazione verificata;
+2. separazione tra logica della blockchain e interfaccia grafica;
+3. test automatici per blocchi, saldi e ricompense simulate;
+4. persistenza locale trasparente;
+5. eventuale versione a punti o su testnet, solo dopo aver verificato un interesse reale e senza fondi veri.
 
-- Android 10+ o iOS 13+
-- CPU quad-core
-- Connessione Wi-Fi o 4G
+Non sono previste date di lancio, quotazioni o rendimenti.
 
-### Modalità Operative
+## 6. Smart contract
 
-- Mining passivo
-- Mining attivo
+I contratti in `smart-contracts/` sono esempi di studio. Presentano limiti noti e non sono stati sottoposti ad audit. In particolare, lo staking non definisce una fonte sostenibile per le ricompense e un nuovo deposito può azzerare il tempo già maturato; la governance è una semplificazione senza scadenze e quorum realistici.
 
-### Sicurezza
-
-- Sandbox interno
-- Verifica biometrica
-
----
-
-## 5. Emissione e Distribuzione
-
-- Totale: 1 miliardo di Ebit
-- 10% agli sviluppatori
-- 20% per staking
-- 70% per mining
-
-### Ricompense
-
-- 0.01 Ebit per micro-task
-- Bonus settimanale
-
-### Anti-Speculazione
-
-- Tetto massimo di transazioni giornaliere
-- Decay rate
-
----
-
-## 6. Impatto Ambientale
-
-- Consumo energetico per transazione: 0.05 kWh
-- Partnership con progetti di riforestazione
-- Incentivi per fonti rinnovabili
-
-### Grafico Comparativo
-
-| Criptovaluta | Consumo Energetico (kWh) |
-|--------------|--------------------------|
-| Bitcoin      | 707                      |
-| Ethereum     | 62                       |
-| Monero       | 0.5                      |
-| **Ebit**     | **0.05**                 |
-
----
-
-## 7. Test e Simulazioni
-
-- 10.000 transazioni simulate
-- Tempo medio: 18 secondi
-- Consumo medio: 0.04 kWh
-
-### Simulazione Economica
-
-- Utente medio: 2.5 Ebit/settimana
-- Valore stimato: 0.10 €/Ebit → 1 €/settimana
-
----
-
-## 8. Sicurezza e Governance
-
-- Crittografia SHA-3
-- Protezione contro attacchi Sybil
-- Votazioni mensili
-- Sistema di delega
-
----
-
-## 9. Roadmap
-
-| Fase        | Periodo     | Dettagli                          |
-|-------------|-------------|-----------------------------------|
-| Testnet     | Q1 2026     | Rete di prova pubblica            |
-| Mainnet     | Q2 2026     | Lancio ufficiale                  |
-| Exchange    | Q3 2026     | Listing su DEX e CEX              |
-| Mobile App  | Q4 2026     | Wallet con mining integrato       |
-
----
-
-## 10. Conclusione
-
-Ebit rappresenta una nuova generazione di criptovalute: accessibile, sostenibile e equa. Con un’architettura leggera e un algoritmo innovativo, Ebit punta a rivoluzionare il concetto di mining, rendendolo un’attività quotidiana e inclusiva.
+Non distribuirli su una rete reale con fondi veri.
