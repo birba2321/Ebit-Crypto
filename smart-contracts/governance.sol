@@ -1,4 +1,6 @@
 // SPDX-License-Identifier: MIT
+// ATTENZIONE: esempio di studio, non sottoposto ad audit.
+// Non distribuire su una rete reale con fondi veri. Vedi README.md in questa cartella.
 pragma solidity ^0.8.0;
 
 contract EbitGovernance {
