@@ -14,6 +14,8 @@ SPEC.loader.exec_module(risk_calculator)
 MiningScenario = risk_calculator.MiningScenario
 assess = risk_calculator.assess
 stress_test = risk_calculator.stress_test
+scenario_from_gui_inputs = risk_calculator.scenario_from_gui_inputs
+format_assessment_it = risk_calculator.format_assessment_it
 
 
 class RiskCalculatorTests(unittest.TestCase):
@@ -75,6 +77,36 @@ class RiskCalculatorTests(unittest.TestCase):
 
         self.assertAlmostEqual(result.daily_reward_net, 14)
         self.assertAlmostEqual(result.daily_operating_profit, 8)
+
+    def test_gui_inputs_convert_downtime_and_format_results(self):
+        scenario = scenario_from_gui_inputs(
+            hardware_cost=3000,
+            power_watts=3000,
+            electricity_price_per_kwh=0.30,
+            expected_daily_reward_value=15,
+            pool_fee_percent=0,
+            downtime_days_per_year=0,
+        )
+
+        result = assess(scenario)
+        stressed = stress_test(scenario, reward_value_change_percent=-30)
+        text = format_assessment_it(result, stressed)
+
+        self.assertAlmostEqual(scenario.uptime_percent, 100)
+        self.assertIn("21,60 €", text)
+        self.assertIn("-6,60 €", text)
+        self.assertIn("non recuperato", text)
+        self.assertIn("-11,10 €", text)
+
+    def test_gui_downtime_is_validated(self):
+        with self.assertRaises(ValueError):
+            scenario_from_gui_inputs(
+                hardware_cost=3000,
+                power_watts=3000,
+                electricity_price_per_kwh=0.30,
+                expected_daily_reward_value=15,
+                downtime_days_per_year=366,
+            )
 
     def test_invalid_percent_is_rejected(self):
         with self.assertRaises(ValueError):

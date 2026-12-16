@@ -146,6 +146,67 @@ def stress_test(
     return assess(stressed)
 
 
+def scenario_from_gui_inputs(
+    *,
+    hardware_cost: float,
+    power_watts: float,
+    electricity_price_per_kwh: float,
+    expected_daily_reward_value: float,
+    pool_fee_percent: float = 0.0,
+    downtime_days_per_year: float = 0.0,
+) -> MiningScenario:
+    """Crea uno scenario dai campi semplici mostrati nell'interfaccia."""
+
+    if not math.isfinite(downtime_days_per_year) or not (
+        0 <= downtime_days_per_year <= 365
+    ):
+        raise ValueError("I giorni di fermo all'anno devono essere tra 0 e 365")
+    uptime_percent = (365 - downtime_days_per_year) / 365 * 100
+    return MiningScenario(
+        hardware_cost=hardware_cost,
+        power_watts=power_watts,
+        electricity_price_per_kwh=electricity_price_per_kwh,
+        expected_daily_reward_value=expected_daily_reward_value,
+        pool_fee_percent=pool_fee_percent,
+        uptime_percent=uptime_percent,
+    )
+
+
+def format_euro_it(value: float) -> str:
+    """Formatta un importo in euro con virgola decimale."""
+
+    formatted = f"{value:,.2f}"
+    formatted = formatted.replace(",", " ").replace(".", ",")
+    return f"{formatted} €"
+
+
+def format_assessment_it(
+    result: RiskAssessment, stressed: RiskAssessment
+) -> str:
+    """Testo dei risultati mostrato dalla GUI."""
+
+    if result.break_even_daily_reward_value is None:
+        break_even = "irraggiungibile con questi dati"
+    else:
+        break_even = format_euro_it(result.break_even_daily_reward_value) + " al giorno"
+    if result.payback_days is None:
+        payback = "non recuperato in questo scenario"
+    else:
+        payback = f"circa {result.payback_days:,.0f} giorni".replace(",", " ")
+
+    return "\n".join(
+        [
+            f"Costo elettrico giornaliero: {format_euro_it(result.daily_electricity_cost)}",
+            f"Ricompense nette giornaliere: {format_euro_it(result.daily_reward_net)}",
+            f"Risultato operativo giornaliero: {format_euro_it(result.daily_operating_profit)}",
+            f"Pareggio operativo: ricompense lorde di almeno {break_even}",
+            f"Recupero del costo hardware: {payback}",
+            "Scenario di stress, ricompense -30%: "
+            f"{format_euro_it(stressed.daily_operating_profit)} al giorno",
+        ]
+    )
+
+
 def _format_money(value: float) -> str:
     return f"{value:,.2f}"
 

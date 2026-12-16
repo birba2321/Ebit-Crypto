@@ -1,29 +1,41 @@
-# Guida al mining simulato di Ebit
+# Guida alla simulazione dei rischi del mining
 
-Nel prototipo Ebit, “minare” significa chiedere al programma di creare un nuovo blocco locale e assegnare una ricompensa simulata. Non viene svolto un lavoro crittografico competitivo e non viene generato valore economico.
+Ebit non mina davvero e non assegna ricompense reali. La sua schermata principale serve a confrontare le ricompense attese con i costi che spesso vengono dimenticati: elettricità, hardware, commissioni e fermi.
 
-## Come funziona la simulazione
+## Come usare la schermata
 
 1. Avvia il prototipo seguendo la [guida di installazione](install-guide.md).
-2. Premi **Avvia Mining**.
-3. Ogni due secondi circa, il programma aggiunge un blocco alla catena in memoria.
-4. Per ogni blocco assegna **0,01 Ebit simulati** al miner configurato nel codice.
-5. Saldo, storico e grafico si aggiornano nella finestra.
-6. Premi **Ferma Mining** per interrompere la creazione di nuovi blocchi.
+2. Inserisci il consumo reale della macchina in watt.
+3. Inserisci il prezzo dell'elettricità che paghi davvero, in euro per kWh.
+4. Inserisci il valore giornaliero delle ricompense che ti aspetti, senza darlo per garantito.
+5. Aggiungi costo dell'hardware, commissione della pool e giorni di fermo stimati.
+6. Leggi il risultato operativo e il punto di pareggio prima di guardare a eventuali guadagni.
+
+## Come leggere i risultati
+
+- **Costo elettrico giornaliero:** quanto spendi solo per tenere accesa la macchina.
+- **Ricompense nette giornaliere:** ricompense attese dopo commissione della pool e fermi stimati.
+- **Risultato operativo giornaliero:** ricompense nette meno elettricità. Se è negativo, lo scenario perde denaro ogni giorno.
+- **Pareggio operativo:** valore lordo minimo delle ricompense per coprire i costi operativi considerati.
+- **Recupero dell'hardware:** tempo stimato per ripagare la macchina con il risultato operativo; se il risultato è negativo, l'hardware non viene recuperato.
+- **Scenario di stress:** risultato se le ricompense perdono il 30% del loro valore, per esempio per calo di prezzo o aumento di difficoltà.
+
+## Esempio
+
+Con una macchina da 3.000 W, elettricità a 0,30 €/kWh e ricompense attese da 15 € al giorno:
+
+- elettricità: **21,60 € al giorno**;
+- risultato operativo: **-6,60 € al giorno**;
+- pareggio: servono ricompense lorde di almeno **21,60 € al giorno**;
+- con ricompense ridotte del 30%, la perdita operativa sale a **11,10 € al giorno**.
+
+In questo scenario comprare la macchina non ha senso economico, anche prima di contare manutenzione, guasti e perdita di valore dell'hardware.
 
 ## Limiti da conoscere
 
-- La catena esiste solo mentre il programma è aperto.
-- Non ci sono altri nodi con cui raggiungere un consenso.
-- L'hash del blocco serve a mostrare il collegamento con il blocco precedente, ma il nonce casuale non implementa Proof of Work né Proof of Efficiency.
-- Premere più volte **Avvia Mining** può avviare più timer: è un difetto noto da correggere nella fase di rifinitura del codice.
-- Gli Ebit accumulati non sono trasferibili e non hanno valore.
+- I dati di partenza sono ipotesi dell'utente, non dati di mercato in tempo reale.
+- Prezzo delle monete, difficoltà, commissioni e costi elettrici possono cambiare.
+- Il calcolatore semplifica fermi e commissioni e non include tasse o consulenza legale.
+- Un risultato positivo in uno scenario ottimistico non significa che il mining sia conveniente o sicuro.
 
-## Perché simularlo
-
-La simulazione permette di osservare in sicurezza concetti di base — blocchi, hash, ricompense e crescita del saldo — prima di affrontare problemi molto più complessi come identità, sicurezza, consenso distribuito e prevenzione degli abusi.
-
-
-## Dalla simulazione alla valutazione dei rischi
-
-Vedere le ricompense crescere non basta per decidere se minare conviene. Prima di comprare hardware o sottoscrivere un contratto, usa la [guida alla valutazione dei rischi](risk-guide.md) e il calcolatore in `wallet-app/risk_calculator.py` per confrontare ricompense, elettricità, hardware e scenari sfavorevoli.
+Per il metodo completo e la checklist prima di spendere, leggi la [guida alla valutazione dei rischi](risk-guide.md).

@@ -41,7 +41,7 @@ Ebit-Crypto/
 ```
 
 - `wallet-app/risk_calculator.py` calcola costo elettrico, ricompense nette, punto di pareggio operativo, recupero stimato dell'hardware e uno scenario di stress con ricompense ridotte del 30%.
-- `wallet-app/ebit_app_advanced.py` è un prototipo desktop con interfaccia Kivy: crea blocchi in memoria, assegna una ricompensa simulata e mostra saldo, storico e grafico.
+- `wallet-app/ebit_app_advanced.py` è l'interfaccia grafica Kivy del calcolatore: raccoglie consumo, prezzo dell'elettricità, ricompense attese, costo hardware, commissioni e fermi, poi mostra costi, pareggio, recupero dell'hardware e scenario di stress.
 - `smart-contracts/` contiene due contratti Solidity di studio, uno per lo staking e uno per una governance semplificata. **Non sono stati sottoposti ad audit e non vanno distribuiti su una rete reale con fondi veri.**
 - `whitepaper.md` descrive l'idea originale, il cambio di direzione e ciò che resta soltanto un concept.
 - `docs/` contiene le guide per installare il prototipo, capire la simulazione e valutare i rischi.
@@ -60,7 +60,7 @@ python wallet-app/risk_calculator.py \
 
 ## Avvio del simulatore visivo
 
-Il prototipo grafico richiede Python e le librerie Kivy e Matplotlib. Le dipendenze non sono ancora raccolte in un file di requisiti definitivo, quindi l'installazione può richiedere qualche aggiustamento a seconda del sistema operativo.
+Il prototipo grafico richiede Python e Kivy. Le dipendenze non sono ancora raccolte in un file di requisiti definitivo, quindi l'installazione può richiedere qualche aggiustamento a seconda del sistema operativo. Il calcolatore da riga di comando usa invece solo la libreria standard di Python.
 
 ```bash
 python wallet-app/ebit_app_advanced.py
@@ -78,10 +78,9 @@ Per i dettagli vedi la [guida di installazione](docs/install-guide.md) e la [gui
 
 ## Possibili prossimi passi
 
-1. Integrare il calcolatore dei rischi nell'interfaccia grafica, mostrando costi e scenari accanto alle ricompense simulate.
-2. Aggiungere scenari guidati per principianti e una checklist anti-truffa interattiva.
-3. Rendere riproducibile l'installazione con requisiti e istruzioni verificate.
-4. Separare la logica della blockchain dall'interfaccia e ampliare i test automatici.
+1. Aggiungere scenari guidati per principianti e una checklist anti-truffa interattiva.
+2. Rendere riproducibile l'installazione con requisiti e istruzioni verificate.
+3. Ampliare i test automatici e verificare l'interfaccia su sistemi operativi diversi.
 
 ## Licenza
 

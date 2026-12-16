@@ -30,7 +30,7 @@ Se le ricompense valgono 15 € al giorno, il risultato operativo è **-6,60 €
 
 ## Usare il calcolatore
 
-Il modulo `wallet-app/risk_calculator.py` calcola costo elettrico, ricompense nette, punto di pareggio operativo, tempo stimato di recupero dell'hardware e uno scenario di stress con ricompense ridotte del 30%.
+L'interfaccia grafica in `wallet-app/ebit_app_advanced.py` e il modulo `wallet-app/risk_calculator.py` calcolano costo elettrico, ricompense nette, punto di pareggio operativo, tempo stimato di recupero dell'hardware e uno scenario di stress con ricompense ridotte del 30%.
 
 Esempio:
 

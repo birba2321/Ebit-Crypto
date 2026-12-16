@@ -14,13 +14,12 @@ Questa resta la visione di partenza, ma non va confusa con ciò che il codice fa
 La repository contiene:
 
 - un calcolatore educativo che confronta ricompense, elettricità, hardware, commissioni, fermi e scenari sfavorevoli;
-- un prototipo desktop in Python/Kivy che crea una catena di blocchi in memoria;
-- una ricompensa simulata di 0,01 Ebit per blocco;
-- una dashboard con saldo, storico dei blocchi e grafico;
+- un'interfaccia desktop in Python/Kivy che mostra costi, pareggio, recupero dell'hardware e scenario di stress;
+- test automatici per i calcoli principali;
 - due smart contract Solidity di studio per staking e governance semplificata;
 - guide introduttive al prototipo.
 
-Il prototipo è utile per osservare concetti come blocco precedente, hash, saldo e ricompensa, senza usare denaro vero.
+Il prototipo è utile per confrontare ricompense e costi senza usare denaro vero e per riconoscere quando uno scenario è già in perdita prima ancora di iniziare.
 
 ## 3. Che cosa non esiste ancora
 
@@ -47,11 +46,10 @@ Per questo il progetto viene ricondotto al suo ambito più onesto e sostenibile:
 
 Se il prototipo verrà ripreso, i passi sensati sono, in ordine:
 
-1. integrare costi e scenari di stress nell'interfaccia, accanto alle ricompense simulate;
-2. aggiungere esempi guidati e una checklist anti-truffa per principianti;
-3. installazione riproducibile e documentazione verificata;
-4. separazione tra logica della blockchain e interfaccia grafica, con test automatici;
-5. persistenza locale trasparente delle simulazioni, senza dati finanziari reali.
+1. aggiungere esempi guidati e una checklist anti-truffa interattiva per principianti;
+2. installazione riproducibile e documentazione verificata;
+3. test automatici più ampi e verifica dell'interfaccia su sistemi operativi diversi;
+4. persistenza locale trasparente delle simulazioni, senza dati finanziari reali.
 
 Non sono previste date di lancio, quotazioni o rendimenti.
 
