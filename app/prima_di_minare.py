@@ -50,13 +50,13 @@ def parse_number(text: str, label: str) -> float:
         raise ValueError(f"Valore non valido per: {label}") from exc
 
 
-class EbitRiskUI(BoxLayout):
+class PrimaDiMinareUI(BoxLayout):
     def __init__(self, **kwargs):
         super().__init__(orientation="vertical", padding=16, spacing=12, **kwargs)
 
         self.add_widget(
             Label(
-                text="Ebit — valutare i rischi del mining",
+                text="PrimaDiMinare — valutare i rischi del mining",
                 font_size=24,
                 size_hint_y=None,
                 height=40,
@@ -160,12 +160,12 @@ class EbitRiskUI(BoxLayout):
             self.result_label.color = (1, 1, 1, 1)
 
 
-class EbitApp(App):
-    title = "Ebit — rischi del mining"
+class PrimaDiMinareApp(App):
+    title = "PrimaDiMinare — rischi del mining"
 
     def build(self):
-        return EbitRiskUI()
+        return PrimaDiMinareUI()
 
 
 if __name__ == "__main__":
-    EbitApp().run()
+    PrimaDiMinareApp().run()

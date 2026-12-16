@@ -1,6 +1,6 @@
 # Valutare i rischi prima di iniziare a minare
 
-Ebit vuole aiutare chi si avvicina al mining a fare i conti completi prima di comprare hardware, sottoscrivere un contratto o credere a una promessa di rendimento.
+PrimaDiMinare vuole aiutare chi si avvicina al mining a fare i conti completi prima di comprare hardware, sottoscrivere un contratto o credere a una promessa di rendimento.
 
 > Questo materiale è educativo. Non prevede guadagni, non valuta un investimento specifico e non sostituisce il parere di un professionista qualificato.
 
@@ -30,12 +30,12 @@ Se le ricompense valgono 15 € al giorno, il risultato operativo è **-6,60 €
 
 ## Usare il calcolatore
 
-L'interfaccia grafica in `wallet-app/ebit_app_advanced.py` e il modulo `wallet-app/risk_calculator.py` calcolano costo elettrico, ricompense nette, punto di pareggio operativo, tempo stimato di recupero dell'hardware e uno scenario di stress con ricompense ridotte del 30%.
+L'interfaccia grafica in `app/prima_di_minare.py` e il modulo `app/risk_calculator.py` calcolano costo elettrico, ricompense nette, punto di pareggio operativo, tempo stimato di recupero dell'hardware e uno scenario di stress con ricompense ridotte del 30%.
 
 Esempio:
 
 ```bash
-python wallet-app/risk_calculator.py \
+python app/risk_calculator.py \
   --hardware-cost 3000 \
   --power-watts 3000 \
   --electricity-price 0.30 \
@@ -45,7 +45,7 @@ python wallet-app/risk_calculator.py \
 Puoi aggiungere commissioni della pool, percentuale di funzionamento, altri costi giornalieri, valore residuo dell'hardware e durata dello scenario. Controlla le opzioni con:
 
 ```bash
-python wallet-app/risk_calculator.py --help
+python app/risk_calculator.py --help
 ```
 
 I dati inseriti determinano il risultato: usa il prezzo elettrico reale della tua bolletta, includendo le componenti che paghi davvero, e non fidarti di stime di ricompensa fornite da chi vuole venderti hardware o contratti.

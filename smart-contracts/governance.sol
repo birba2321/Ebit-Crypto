@@ -3,7 +3,7 @@
 // Non distribuire su una rete reale con fondi veri. Vedi README.md in questa cartella.
 pragma solidity ^0.8.0;
 
-contract EbitGovernance {
+contract GovernanceEsempio {
     struct Proposal {
         string description;
         uint256 voteCount;

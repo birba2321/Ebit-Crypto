@@ -1,11 +1,11 @@
-# Ebit — concept e stato del prototipo
+# PrimaDiMinare — concept e stato del prototipo
 
 **Stato:** prototipo educativo  
 **Ultimo aggiornamento:** dicembre 2026
 
 ## 1. Idea originale
 
-Ebit nasceva dall'idea di rendere il mining di una moneta digitale più accessibile, anche da dispositivi mobili, con un consumo energetico contenuto. L'algoritmo immaginato era chiamato **Proof of Efficiency (PoE)**: piccoli compiti distribuiti, ricompense proporzionali a partecipazione e affidabilità, e un'attenzione particolare all'impatto ambientale.
+PrimaDiMinare nasceva dall'idea di rendere il mining di una moneta digitale più accessibile, anche da dispositivi mobili, con un consumo energetico contenuto. L'algoritmo immaginato era chiamato **Proof of Efficiency (PoE)**: piccoli compiti distribuiti, ricompense proporzionali a partecipazione e affidabilità, e un'attenzione particolare all'impatto ambientale.
 
 Questa resta la visione di partenza, ma non va confusa con ciò che il codice fa oggi.
 
@@ -34,7 +34,7 @@ Non sono implementati:
 - un token distribuito, una testnet o una mainnet;
 - app Android o iOS.
 
-Di conseguenza, **gli Ebit mostrati dal simulatore non hanno valore economico** e non rappresentano una promessa di guadagno futuro.
+Di conseguenza, **le ricompense simulate mostrate dal simulatore non hanno valore economico** e non rappresentano una promessa di guadagno futuro.
 
 ## 4. Perché non lanciarla come moneta reale
 

@@ -1,6 +1,6 @@
 # Guida alla simulazione dei rischi del mining
 
-Ebit non mina davvero e non assegna ricompense reali. La sua schermata principale serve a confrontare le ricompense attese con i costi che spesso vengono dimenticati: elettricità, hardware, commissioni e fermi.
+PrimaDiMinare non mina davvero e non assegna ricompense reali. La sua schermata principale serve a confrontare le ricompense attese con i costi che spesso vengono dimenticati: elettricità, hardware, commissioni e fermi.
 
 ## Come usare la schermata
 
