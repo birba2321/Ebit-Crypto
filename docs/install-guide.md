@@ -15,11 +15,23 @@ Per l'interfaccia grafica:
 - Kivy;
 - un ambiente desktop in grado di aprire una finestra grafica.
 
-Le dipendenze dell'interfaccia non sono ancora raccolte in un file di requisiti definitivo. A seconda del sistema operativo, l'installazione di Kivy può richiedere passaggi specifici; fai riferimento alla documentazione ufficiale di Kivy per la tua piattaforma.
+Le dipendenze dell'interfaccia sono raccolte in `requirements.txt` nella cartella principale della repository (Kivy, verificato con la versione 2.3.2).
+
+## Installazione delle dipendenze
+
+Dalla cartella principale della repository, consigliamo un ambiente virtuale dedicato:
+
+```bash
+python -m venv .venv
+source .venv/bin/activate   # su Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+```
+
+Se il comando `python` non è disponibile, prova con `python3`. A seconda del sistema operativo, l'installazione di Kivy può richiedere passaggi specifici; in caso di errori fai riferimento alla documentazione ufficiale di Kivy per la tua piattaforma.
 
 ## Avvio dell'interfaccia grafica
 
-Dalla cartella principale della repository:
+Dalla cartella principale della repository, con l'ambiente virtuale attivo:
 
 ```bash
 python app/prima_di_minare.py
@@ -59,6 +71,6 @@ python app/risk_calculator.py \
 
 ## Problemi comuni
 
-- **Modulo Kivy mancante:** installa Kivy per la stessa versione di Python usata per avviare lo script, oppure usa il calcolatore da riga di comando.
+- **Modulo Kivy mancante:** attiva l'ambiente virtuale ed esegui `pip install -r requirements.txt` con la stessa versione di Python usata per avviare lo script, oppure usa il calcolatore da riga di comando, che non richiede Kivy.
 - **Finestra che non si apre:** verifica che l'ambiente desktop e Kivy siano configurati correttamente.
 - **Risultato inatteso:** controlla unità di misura e virgola decimale; il prezzo elettrico va inserito in euro per kWh, non per MWh.
