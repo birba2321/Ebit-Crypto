@@ -60,7 +60,7 @@ python app/risk_calculator.py \
 
 ## Avvio del simulatore visivo
 
-Il prototipo grafico richiede Python e Kivy. Le dipendenze non sono ancora raccolte in un file di requisiti definitivo, quindi l'installazione può richiedere qualche aggiustamento a seconda del sistema operativo. Il calcolatore da riga di comando usa invece solo la libreria standard di Python.
+Il prototipo grafico richiede Python e Kivy; le dipendenze sono raccolte in `requirements.txt` e si installano con `pip install -r requirements.txt`. Il calcolatore da riga di comando usa invece solo la libreria standard di Python.
 
 ```bash
 python app/prima_di_minare.py

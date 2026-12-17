@@ -1,0 +1,5 @@
+# Dipendenze per l'interfaccia grafica di PrimaDiMinare.
+# Il calcolatore da riga di comando (app/risk_calculator.py) non richiede
+# nessuna libreria esterna: usa solo la libreria standard di Python 3.10+.
+# Versione verificata con l'interfaccia: Kivy 2.3.2.
+Kivy>=2.3.0,<2.4
